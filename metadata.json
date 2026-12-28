@@ -1,0 +1,6 @@
+{
+  "name": "Chicken Cross",
+  "description": "Portrait-first offline arcade game where a chicken hops across busy traffic lanes to build a points multiplier. Points only — no real money or gambling.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
